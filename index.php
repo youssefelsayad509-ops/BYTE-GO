@@ -118,6 +118,12 @@
     <p>Good Food. Good Mood. That's BITE&GO.</p>
     <span>© 2026 BITE&GO. All Rights Reserved.</span>
 </footer>
+<section style="text-align:center; padding:30px; background:#111; color:white;">
+    <h2>Welcome to Our Project</h2>
+    <p>Improved by a new contributor 🚀</p>
+    <p>Thanks for visiting!</p>
+</section>
 
+    
 </body>
 </html>
